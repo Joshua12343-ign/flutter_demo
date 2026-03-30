@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "614483434931",
+    "project_id": "inkflow-a684a",
+    "storage_bucket": "inkflow-a684a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614483434931:android:94e924b23931af25253fc6",
+        "android_client_info": {
+          "package_name": "com.example.flutter_demo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "614483434931-2iqdnp15e1f531h3lkhce01a5n2mhnrs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBy4gCfxgPUDix3Zt7ZFT5gL2_tec-HCsQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "614483434931-2iqdnp15e1f531h3lkhce01a5n2mhnrs.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
